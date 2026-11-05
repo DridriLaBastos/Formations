@@ -12,7 +12,7 @@
 	<artifactId>resource</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name/>
-	<description/>
+	<description> A resource server that doesn't make any request and only stores a resource <description/>
 	<url/>
 	<licenses>
 		<license/>
