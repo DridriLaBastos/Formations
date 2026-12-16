@@ -1,0 +1,35 @@
+info:
+  name: get token
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{{KEYCLOACK_TOKEN_URL}}"
+  body:
+    type: form-urlencoded
+    data:
+      - name: grant_type
+        value: client_credentials
+      - name: client_id
+        value: oauth2-client-credentials
+        description: Value retrieved from the Keycloack 'Client ID' field of the client
+      - name: client_secret
+        value: X3CB1Oh18uy8Xkp6oLyzlYx2MHzJLHNf
+        description: Value retrieved from the Keycloack field Clients -> Credentials -> Client Secret
+      - name: scope
+        value: openid email profile
+  auth: inherit
+
+runtime:
+  variables:
+    - name: KEYCLOACK_TOKEN_URL
+      value: http://localhost:8443/realms/oauth2-demo/protocol/openid-connect/token
+      description: URL retrieved from Real Settings -> OpenID Endpoint Configuration -> token_endpoint to retrieve a new token
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

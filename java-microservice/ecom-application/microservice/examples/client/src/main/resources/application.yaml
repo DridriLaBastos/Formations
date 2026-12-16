@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: client
+  security:
+    oauth2:
+      client:
+        registration:
+          keycloak-client:
+            client-id: oauth2-client-credentials
+            client-secret: X3CB1Oh18uy8Xkp6oLyzlYx2MHzJLHNf
+            authorization-grant-type: client_credentials
+            scope: openid,profile,roles,email
+        provider:
+          keycloak-client:
+            token-uri: http://localhost:8443/realms/oauth2-demo/protocol/openid-connect/token
+      resourceserver:
+        # URL from wich to get the JWT token
+        jwt:
+          issuer-uri: http://localhost:8443/realms/oauth2-demo
+
+service2:
+  url: http://localhost:8082

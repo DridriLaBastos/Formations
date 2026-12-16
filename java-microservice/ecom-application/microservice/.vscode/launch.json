@@ -6,17 +6,16 @@
     "configurations": [
         {
             "type": "java",
-            "name": "PureClientApplication",
+            "name": "ResourceApplication",
             "request": "launch",
-            "mainClass": "fr.adriencournand.example.pure_client.PureClientApplication",
-            "projectName": "pure-client"
+            "mainClass": "fr.adriencournand.example.resource.ResourceApplication"
         },
         {
             "type": "java",
-            "name": "ResourceApplication",
+            "name": "ClientApplication",
             "request": "launch",
-            "mainClass": "fr.adriencournand.example.resource.ResourceApplication",
-            "projectName": "resource"
+            "mainClass": "fr.adriencournand.example.client.ClientApplication",
+            "projectName": "fr.adriencournand.example-client"
         },
         {
             "type": "java",

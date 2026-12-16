@@ -866,3 +866,7 @@ spring:
           keycloak-client:
             token-uri: <Real settings -> OpenID Endpoint Configuration -> token_endpoint>
 ```
+#### Client Server Application
+A client server application might be usefull when an application needs to validate a token from an endpoint before making another request
+
+* https://www.jwt.io/ get info from a token
