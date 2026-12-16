@@ -9,6 +9,21 @@ http:
   headers:
     - name: Authorization
       value: Bearer eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICJINUpWQnRJd2g1Wk9Zb2lERXFTdHVYV3ZVWjBpOHg5MzZyUTlVSlB3WW5FIn0.eyJleHAiOjE3OTc0NDg5OTMsImlhdCI6MTc5NzQ0ODY5MywianRpIjoidHJydGNjOjYxODBmYTJjLWRlY2YtYmI2Ny0zMzM5LTQwZmI1ZmIwMWIyNCIsImlzcyI6Imh0dHA6Ly9sb2NhbGhvc3Q6ODQ0My9yZWFsbXMvb2F1dGgyLWRlbW8iLCJhdWQiOiJhY2NvdW50Iiwic3ViIjoiYTBkOThlMWItNzhmYS00NDg5LTlmNDYtOWEwNGU0NTk5NTNhIiwidHlwIjoiQmVhcmVyIiwiYXpwIjoib2F1dGgyLWNsaWVudC1jcmVkZW50aWFscyIsImFjciI6IjEiLCJhbGxvd2VkLW9yaWdpbnMiOlsiLyoiXSwicmVhbG1fYWNjZXNzIjp7InJvbGVzIjpbImRlZmF1bHQtcm9sZXMtb2F1dGgyLWRlbW8iLCJvZmZsaW5lX2FjY2VzcyIsInVtYV9hdXRob3JpemF0aW9uIl19LCJyZXNvdXJjZV9hY2Nlc3MiOnsiYWNjb3VudCI6eyJyb2xlcyI6WyJtYW5hZ2UtYWNjb3VudCIsIm1hbmFnZS1hY2NvdW50LWxpbmtzIiwidmlldy1wcm9maWxlIl19fSwic2NvcGUiOiJvcGVuaWQgZW1haWwgcHJvZmlsZSIsImNsaWVudEhvc3QiOiIxNzIuMTcuMC4xIiwiZW1haWxfdmVyaWZpZWQiOmZhbHNlLCJwcmVmZXJyZWRfdXNlcm5hbWUiOiJzZXJ2aWNlLWFjY291bnQtb2F1dGgyLWNsaWVudC1jcmVkZW50aWFscyIsImNsaWVudEFkZHJlc3MiOiIxNzIuMTcuMC4xIiwiY2xpZW50X2lkIjoib2F1dGgyLWNsaWVudC1jcmVkZW50aWFscyJ9.lLcZeXRxOrvPLBi_MPrp04bXPNS0XeLgeCrJFsu1uTaeinnugStfn5w8AzP5DR8u5ahnR_EzzBw3Bj3nOExFp2cADzQXmnUf6Ka0nOkg13AaPbHksUbdvaH7gYdVkpdGUk_YTJiFzmL803Y7cBf5yCet_19RJiXoy0PTyiyCV5zyrLOB0wHeARqq09UkEF8NDkaa2jwp-VD5xskxbh64V-foBU_QpZ4_Ag9iZXXJh9RVrx8C1NaQvhkTauXqXVbRuj17ICReMuHuG5xprhaZwxNTysV62-VGMB4fRD8LVqQkxtL1As3mpCNbbv93ByF_867rdSQdsjSXBhORTYmksg
+      disabled: true
+  auth:
+    type: oauth2
+    flow: client_credentials
+    accessTokenUrl: http://localhost:8443/realms/oauth2-demo/protocol/openid-connect/token
+    credentials:
+      clientId: oauth2-client-credentials
+      clientSecret: X3CB1Oh18uy8Xkp6oLyzlYx2MHzJLHNf
+      placement: basic_auth_header
+    scope: openid profile roles email
+    tokenConfig:
+      id: oauth-client-credentials
+      placement:
+        header: Bearer
+      source: access_token
 
 settings:
   encodeUrl: true
