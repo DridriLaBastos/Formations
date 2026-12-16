@@ -870,3 +870,6 @@ spring:
 A client server application might be usefull when an application needs to validate a token from an endpoint before making another request
 
 * https://www.jwt.io/ get info from a token
+
+#### Reusing Token
+Reusing token might be important because authorization informations can be embeded inside the token and those informations could be important to keep to access the resource from the resource server
