@@ -873,3 +873,12 @@ A client server application might be usefull when an application needs to valida
 
 #### Reusing Token
 Reusing token might be important because authorization informations can be embeded inside the token and those informations could be important to keep to access the resource from the resource server
+
+### PKCE Flow
+Pronounced "Pixie Flow"
+
+* PKCE stands for Proof Key for Code Exchange
+
+PKCE is useful when the secret cannot be stored safely inside the app (single page applciation, mobile application, etc). It is an extension to OAuth2
+
+![PKCE Flow](images/pkce-flow.png)
