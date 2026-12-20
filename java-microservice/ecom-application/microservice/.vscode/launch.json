@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "PkceApplication",
+            "request": "launch",
+            "mainClass": "fr.adriencournand.example.pkce.PkceApplication",
+            "projectName": "pkce"
+        },
+        {
+            "type": "java",
             "name": "ResourceApplication",
             "request": "launch",
             "mainClass": "fr.adriencournand.example.resource.ResourceApplication"
